@@ -17,7 +17,7 @@ if (!fs.existsSync(logsDir)) {
   fs.mkdirSync(logsDir, { recursive: true });
 }
 
-// demo api
+// demo api route
 app.get('/api/demo', (req, res) => {
   const logMessage = `Request at ${new Date().toISOString()} : ${req.ip}\n`;
 
@@ -34,7 +34,7 @@ app.get('/api/demo', (req, res) => {
   res.json({ message: 'demo ok' });
 });
 
-// error handling middleware (ตามโจทย์)
+// error handling middleware
 app.use((err, req, res, next) => {
   console.error(err.stack);
   res.status(500).json({ error: 'Internal Server Error' });

@@ -1,3 +1,4 @@
+// axios integration
 <script setup>
 import { ref, onMounted } from 'vue'
 import axios from 'axios'
@@ -17,3 +18,4 @@ onMounted(async () => {
     <pre>{{ data }}</pre>
   </q-page>
 </template>
+
